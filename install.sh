@@ -1,6 +1,6 @@
 #!/bin/bash
 sudo pacman -S --noconfirm git
-git clone https://github.com/excellogalihs/mocharice
+git clone https://github.com/chexcello/mocharice
 cd mocharice
 chmod +x setup.sh
 chmod +x package.sh
